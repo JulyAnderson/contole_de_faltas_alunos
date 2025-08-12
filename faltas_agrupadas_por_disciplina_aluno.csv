@@ -1,0 +1,453 @@
+disciplina,turma,numero_aluno,total_de_faltas
+PEB I,2º Ano A,29,12
+PEB I,1º Ano A,15,10
+PEB I,5º Ano A,29,9
+PEB I,1º Ano B,36,9
+PEB I,3º Ano A,16,9
+PEB I,4º Ano A,27,8
+PEB I,1º Ano A,6,8
+PEB I,5º Ano A,6,8
+PEB I,2º Ano A,13,7
+PEB I,2º Ano A,18,7
+Inglês,2º Ano A,29,6
+PEB I,2º Ano A,2,6
+PEB I,4º Ano A,8,6
+Inglês,1º Ano A,15,6
+PEB I,5º Ano A,27,6
+Inglês,3º Ano B,3,6
+PEB I,5º Ano B,14,5
+PEB I,4º Ano B,1,5
+PEB I,5º Ano A,8,5
+PEB I,5º Ano A,2,5
+PEB I,3º Ano A,24,5
+PEB I,3º Ano B,3,5
+PEB I,4º Ano B,14,5
+PEB I,4º Ano A,28,5
+PEB I,4º Ano B,6,5
+PEB I,4º Ano B,9,5
+PEB I,1º Ano B,8,5
+Inglês,2º Ano B,21,5
+Inglês,5º Ano B,1,5
+PEB I,1º Ano B,9,4
+PEB I,1º Ano A,7,4
+Inglês,3º Ano B,25,4
+Ed. Física,1º Ano B,36,4
+PEB I,5º Ano A,5,4
+Ed. Física,3º Ano B,25,4
+Ed. Física,3º Ano B,3,4
+PEB I,5º Ano B,20,4
+PEB I,5º Ano B,2,4
+Inglês,1º Ano A,6,4
+PEB I,3º Ano A,14,4
+Ed. Física,4º Ano A,27,4
+PEB I,1º Ano A,20,4
+PEB I,5º Ano A,12,4
+Inglês,2º Ano A,18,4
+PEB I,1º Ano B,19,4
+Inglês,2º Ano B,6,4
+PEB I,2º Ano A,20,4
+PEB I,5º Ano A,13,4
+PEB I,5º Ano A,30,4
+Inglês,4º Ano A,8,4
+Inglês,5º Ano B,2,4
+Inglês,3º Ano B,13,4
+PEB I,1º Ano A,23,4
+Ed. Física,4º Ano A,19,3
+Ed. Física,5º Ano A,29,3
+Inglês,1º Ano A,21,3
+Inglês,1º Ano A,7,3
+PEB I,1º Ano A,5,3
+Inglês,4º Ano A,27,3
+Ed. Física,1º Ano B,8,3
+Inglês,4º Ano B,9,3
+PEB I,5º Ano A,17,3
+PEB I,5º Ano A,21,3
+Ed. Física,1º Ano A,15,3
+PEB I,5º Ano A,25,3
+Ed. Física,1º Ano A,6,3
+Inglês,4º Ano A,11,3
+Inglês,4º Ano A,24,3
+Inglês,5º Ano B,14,3
+PEB I,5º Ano A,28,3
+Inglês,4º Ano A,19,3
+Inglês,2º Ano B,13,3
+PEB I,1º Ano A,21,3
+Inglês,3º Ano B,16,3
+Inglês,2º Ano B,14,3
+Inglês,3º Ano A,16,3
+Inglês,3º Ano A,14,3
+PEB I,1º Ano A,19,3
+Ed. Física,4º Ano A,28,3
+PEB I,3º Ano A,2,3
+PEB I,1º Ano B,26,3
+PEB I,1º Ano B,13,3
+PEB I,1º Ano B,7,3
+Inglês,5º Ano A,29,3
+Inglês,5º Ano A,28,3
+Inglês,4º Ano B,11,3
+Inglês,2º Ano A,2,3
+Inglês,5º Ano B,13,3
+PEB I,1º Ano A,1,3
+PEB I,5º Ano B,19,3
+PEB I,4º Ano A,19,3
+PEB I,4º Ano A,23,3
+Ed. Física,4º Ano A,8,3
+PEB I,4º Ano A,18,3
+PEB I,4º Ano A,3,3
+PEB I,5º Ano B,8,3
+PEB I,4º Ano B,17,3
+Ed. Física,3º Ano A,16,3
+Ed. Física,3º Ano A,24,3
+PEB I,5º Ano A,3,3
+Ed. Física,2º Ano A,18,3
+PEB I,4º Ano B,24,3
+PEB I,4º Ano B,28,3
+PEB I,4º Ano A,21,3
+PEB I,3º Ano A,9,3
+PEB I,3º Ano B,16,3
+PEB I,2º Ano A,25,3
+PEB I,2º Ano A,17,3
+Inglês,2º Ano A,17,3
+PEB I,2º Ano B,6,3
+PEB I,2º Ano A,28,3
+Inglês,1º Ano A,19,2
+PEB I,2º Ano B,21,2
+Ed. Física,5º Ano B,31,2
+PEB I,3º Ano A,3,2
+Inglês,1º Ano A,9,2
+Inglês,1º Ano A,20,2
+Inglês,1º Ano A,27,2
+Ed. Física,5º Ano B,20,2
+Ed. Física,5º Ano B,14,2
+Inglês,1º Ano A,5,2
+PEB I,3º Ano A,8,2
+Ed. Física,5º Ano A,2,2
+Ed. Física,5º Ano A,6,2
+PEB I,3º Ano B,15,2
+PEB I,3º Ano B,13,2
+PEB I,3º Ano B,29,2
+Ed. Física,4º Ano B,9,2
+Ed. Física,4º Ano A,29,2
+Ed. Física,4º Ano B,14,2
+Ed. Física,4º Ano B,1,2
+Ed. Física,4º Ano A,23,2
+PEB I,2º Ano B,24,2
+PEB I,3º Ano B,25,2
+PEB I,3º Ano A,21,2
+PEB I,3º Ano A,13,2
+PEB I,3º Ano A,11,2
+Ed. Física,5º Ano A,8,2
+Ed. Física,4º Ano A,11,2
+Ed. Física,3º Ano B,13,2
+PEB I,4º Ano A,9,2
+Ed. Física,4º Ano B,6,2
+PEB I,4º Ano A,2,2
+Ed. Física,4º Ano A,2,2
+PEB I,4º Ano A,11,2
+Ed. Física,1º Ano A,1,2
+PEB I,4º Ano B,16,2
+Ed. Física,2º Ano B,6,2
+Ed. Física,3º Ano A,2,2
+Ed. Física,3º Ano A,3,2
+PEB I,4º Ano B,4,2
+PEB I,5º Ano B,10,2
+PEB I,5º Ano B,13,2
+PEB I,5º Ano A,31,2
+PEB I,5º Ano B,11,2
+PEB I,4º Ano B,30,2
+Ed. Física,2º Ano A,20,2
+PEB I,4º Ano B,29,2
+Ed. Física,2º Ano B,5,2
+PEB I,5º Ano A,9,2
+Ed. Física,2º Ano A,29,2
+PEB I,4º Ano A,29,2
+PEB I,4º Ano B,2,2
+PEB I,4º Ano B,13,2
+Ed. Física,5º Ano A,28,2
+Ed. Física,5º Ano A,27,2
+Ed. Física,5º Ano A,25,2
+Ed. Física,5º Ano A,21,2
+Ed. Física,5º Ano A,13,2
+PEB I,2º Ano A,1,2
+Inglês,3º Ano B,5,2
+Inglês,3º Ano B,9,2
+Inglês,3º Ano B,14,2
+Inglês,3º Ano A,6,2
+Inglês,3º Ano A,19,2
+PEB I,1º Ano A,16,2
+Inglês,3º Ano A,9,2
+PEB I,1º Ano A,25,2
+Inglês,2º Ano B,2,2
+Inglês,2º Ano B,4,2
+Inglês,2º Ano B,5,2
+Inglês,2º Ano B,8,2
+Inglês,2º Ano B,16,2
+PEB I,1º Ano A,29,2
+PEB I,1º Ano A,27,2
+Inglês,2º Ano B,18,2
+PEB I,2º Ano A,5,2
+PEB I,2º Ano A,6,2
+PEB I,2º Ano A,12,2
+PEB I,2º Ano A,14,2
+PEB I,2º Ano A,16,2
+PEB I,2º Ano B,13,2
+PEB I,2º Ano A,26,2
+PEB I,2º Ano A,27,2
+Inglês,2º Ano A,13,2
+Inglês,2º Ano A,14,2
+Inglês,2º Ano A,27,2
+Inglês,2º Ano A,20,2
+Inglês,4º Ano A,25,2
+Inglês,5º Ano B,8,2
+Inglês,5º Ano B,10,2
+Inglês,3º Ano A,24,2
+Inglês,4º Ano B,14,2
+Inglês,5º Ano A,16,2
+Inglês,5º Ano A,27,2
+Inglês,5º Ano A,31,2
+Inglês,4º Ano A,5,2
+Inglês,4º Ano A,3,2
+Inglês,3º Ano B,29,2
+Inglês,5º Ano B,6,2
+Inglês,5º Ano B,21,2
+Inglês,5º Ano B,31,2
+Inglês,3º Ano B,1,2
+Inglês,5º Ano B,19,2
+Inglês,5º Ano B,11,2
+Inglês,5º Ano A,12,2
+Inglês,4º Ano B,6,2
+Inglês,5º Ano A,8,2
+Ed. Física,1º Ano A,29,2
+Ed. Física,1º Ano B,15,2
+Inglês,4º Ano B,29,2
+Inglês,4º Ano B,24,2
+Inglês,5º Ano A,2,2
+Inglês,5º Ano A,3,2
+Inglês,5º Ano A,6,2
+Inglês,5º Ano A,5,2
+Inglês,4º Ano B,1,2
+PEB I,5º Ano A,26,2
+Ed. Física,1º Ano A,16,2
+Ed. Física,1º Ano A,20,2
+PEB I,5º Ano A,14,2
+PEB I,5º Ano A,16,2
+PEB I,5º Ano A,10,2
+PEB I,5º Ano B,31,2
+PEB I,5º Ano A,11,1
+PEB I,5º Ano A,18,1
+PEB I,5º Ano A,22,1
+PEB I,5º Ano B,24,1
+Ed. Física,1º Ano A,7,1
+Ed. Física,1º Ano A,19,1
+Ed. Física,1º Ano A,23,1
+Ed. Física,1º Ano A,24,1
+Ed. Física,1º Ano A,25,1
+Ed. Física,1º Ano B,13,1
+Ed. Física,1º Ano B,19,1
+Ed. Física,1º Ano B,26,1
+Inglês,4º Ano B,20,1
+Inglês,4º Ano B,22,1
+Inglês,4º Ano B,23,1
+Inglês,4º Ano B,28,1
+Inglês,4º Ano B,30,1
+Inglês,5º Ano A,10,1
+Inglês,5º Ano A,11,1
+Inglês,5º Ano A,13,1
+Inglês,4º Ano A,28,1
+Inglês,4º Ano A,29,1
+Inglês,4º Ano B,2,1
+Inglês,4º Ano B,3,1
+Inglês,4º Ano B,12,1
+Inglês,4º Ano B,13,1
+Inglês,4º Ano B,16,1
+Inglês,4º Ano B,17,1
+Inglês,4º Ano B,18,1
+Inglês,4º Ano B,19,1
+Inglês,5º Ano A,14,1
+Inglês,5º Ano A,17,1
+Inglês,5º Ano A,18,1
+Inglês,5º Ano A,22,1
+Inglês,5º Ano A,25,1
+Inglês,5º Ano B,3,1
+Inglês,5º Ano B,4,1
+Inglês,5º Ano B,5,1
+Inglês,4º Ano A,1,1
+Inglês,4º Ano A,2,1
+Inglês,4º Ano A,9,1
+Inglês,4º Ano A,13,1
+Inglês,4º Ano A,18,1
+Inglês,4º Ano A,21,1
+Inglês,4º Ano A,23,1
+Inglês,4º Ano A,26,1
+Inglês,5º Ano B,18,1
+Inglês,5º Ano B,20,1
+Inglês,5º Ano B,25,1
+Inglês,5º Ano B,27,1
+PEB I,1º Ano A,2,1
+Inglês,3º Ano A,23,1
+Inglês,3º Ano A,25,1
+Inglês,3º Ano B,10,1
+Inglês,3º Ano B,12,1
+Inglês,3º Ano B,20,1
+Inglês,3º Ano B,21,1
+Inglês,3º Ano B,22,1
+Inglês,2º Ano B,24,1
+Inglês,2º Ano B,25,1
+Inglês,2º Ano B,27,1
+Inglês,3º Ano A,2,1
+Inglês,3º Ano A,5,1
+Inglês,3º Ano A,8,1
+Inglês,3º Ano A,10,1
+Inglês,3º Ano A,11,1
+Inglês,3º Ano A,13,1
+Inglês,3º Ano A,21,1
+PEB I,1º Ano A,9,1
+PEB I,1º Ano A,13,1
+PEB I,1º Ano A,24,1
+PEB I,1º Ano A,26,1
+Inglês,2º Ano A,30,1
+Inglês,2º Ano B,1,1
+Inglês,2º Ano B,3,1
+Inglês,2º Ano B,10,1
+Inglês,2º Ano B,17,1
+Inglês,2º Ano B,19,1
+Inglês,2º Ano B,20,1
+PEB I,1º Ano B,14,1
+PEB I,1º Ano B,15,1
+PEB I,1º Ano B,16,1
+PEB I,1º Ano B,17,1
+PEB I,1º Ano B,20,1
+PEB I,1º Ano B,22,1
+PEB I,1º Ano B,24,1
+PEB I,1º Ano B,30,1
+PEB I,1º Ano B,34,1
+Inglês,1º Ano B,36,1
+Inglês,2º Ano A,5,1
+Inglês,2º Ano A,6,1
+Inglês,2º Ano A,12,1
+Inglês,2º Ano A,16,1
+Inglês,2º Ano A,25,1
+Inglês,2º Ano A,26,1
+Inglês,2º Ano A,28,1
+PEB I,2º Ano A,10,1
+PEB I,2º Ano A,11,1
+PEB I,2º Ano A,15,1
+PEB I,2º Ano A,30,1
+PEB I,2º Ano B,3,1
+PEB I,2º Ano B,4,1
+PEB I,2º Ano B,5,1
+PEB I,2º Ano B,7,1
+PEB I,2º Ano B,8,1
+PEB I,2º Ano B,10,1
+PEB I,2º Ano B,14,1
+PEB I,2º Ano B,17,1
+PEB I,2º Ano B,18,1
+PEB I,2º Ano B,19,1
+PEB I,2º Ano B,20,1
+Inglês,1º Ano A,23,1
+Inglês,1º Ano A,25,1
+Inglês,1º Ano A,26,1
+Inglês,1º Ano B,1,1
+Inglês,1º Ano B,7,1
+Inglês,1º Ano B,8,1
+Inglês,1º Ano B,14,1
+Inglês,1º Ano B,15,1
+Inglês,1º Ano B,18,1
+Inglês,1º Ano B,19,1
+Inglês,1º Ano B,22,1
+Ed. Física,5º Ano B,1,1
+Ed. Física,5º Ano B,2,1
+Ed. Física,5º Ano B,3,1
+Ed. Física,5º Ano B,10,1
+Ed. Física,5º Ano B,13,1
+Ed. Física,5º Ano B,19,1
+Inglês,1º Ano A,1,1
+Inglês,1º Ano A,2,1
+Inglês,1º Ano A,13,1
+PEB I,3º Ano A,1,1
+PEB I,3º Ano A,6,1
+PEB I,3º Ano A,10,1
+PEB I,3º Ano A,19,1
+PEB I,3º Ano A,23,1
+PEB I,3º Ano A,25,1
+PEB I,3º Ano B,1,1
+PEB I,3º Ano B,5,1
+PEB I,3º Ano B,6,1
+PEB I,3º Ano B,8,1
+PEB I,3º Ano B,12,1
+PEB I,3º Ano B,14,1
+PEB I,3º Ano B,20,1
+PEB I,3º Ano B,22,1
+PEB I,4º Ano A,1,1
+Ed. Física,4º Ano B,27,1
+Ed. Física,4º Ano B,28,1
+Ed. Física,4º Ano B,30,1
+Ed. Física,5º Ano A,5,1
+Ed. Física,5º Ano A,9,1
+Ed. Física,5º Ano A,10,1
+Ed. Física,5º Ano A,26,1
+Ed. Física,4º Ano A,24,1
+Ed. Física,4º Ano A,26,1
+Ed. Física,4º Ano A,30,1
+Ed. Física,4º Ano B,2,1
+Ed. Física,4º Ano B,4,1
+Ed. Física,4º Ano B,5,1
+Ed. Física,4º Ano B,13,1
+Ed. Física,4º Ano B,24,1
+PEB I,4º Ano A,4,1
+PEB I,4º Ano A,5,1
+PEB I,4º Ano A,6,1
+PEB I,4º Ano A,10,1
+PEB I,4º Ano A,13,1
+PEB I,4º Ano A,22,1
+PEB I,4º Ano A,24,1
+Ed. Física,3º Ano A,25,1
+Ed. Física,3º Ano B,7,1
+Ed. Física,3º Ano B,15,1
+Ed. Física,3º Ano B,29,1
+Ed. Física,4º Ano A,3,1
+Ed. Física,4º Ano A,5,1
+Ed. Física,4º Ano A,9,1
+Ed. Física,4º Ano A,10,1
+Ed. Física,4º Ano A,18,1
+PEB I,4º Ano A,26,1
+PEB I,4º Ano B,3,1
+PEB I,4º Ano B,5,1
+PEB I,4º Ano B,11,1
+PEB I,4º Ano B,12,1
+Ed. Física,2º Ano B,7,1
+Ed. Física,2º Ano B,13,1
+Ed. Física,2º Ano B,17,1
+Ed. Física,2º Ano B,18,1
+Ed. Física,2º Ano B,21,1
+Ed. Física,2º Ano B,25,1
+Ed. Física,3º Ano A,1,1
+Ed. Física,3º Ano A,8,1
+Ed. Física,3º Ano A,11,1
+Ed. Física,3º Ano A,13,1
+Ed. Física,3º Ano A,21,1
+PEB I,4º Ano B,18,1
+PEB I,4º Ano B,19,1
+PEB I,4º Ano B,20,1
+PEB I,4º Ano B,21,1
+PEB I,4º Ano B,22,1
+PEB I,4º Ano B,23,1
+PEB I,4º Ano B,27,1
+Ed. Física,1º Ano A,5,1
+Ed. Física,2º Ano A,5,1
+Ed. Física,2º Ano A,6,1
+Ed. Física,2º Ano A,13,1
+Ed. Física,2º Ano A,15,1
+Ed. Física,2º Ano A,25,1
+Ed. Física,2º Ano A,26,1
+Ed. Física,2º Ano A,28,1
+Ed. Física,2º Ano B,1,1
+Ed. Física,2º Ano B,3,1
+Ed. Física,2º Ano B,4,1
+PEB I,5º Ano B,1,1
+PEB I,5º Ano B,5,1
+PEB I,5º Ano B,12,1
+PEB I,5º Ano B,18,1
+PEB I,5º Ano B,23,1
+Ed. Física,2º Ano A,1,1
+Ed. Física,2º Ano A,2,1
